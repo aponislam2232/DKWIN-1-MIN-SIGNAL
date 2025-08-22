@@ -1,0 +1,1 @@
+# DKWIN-1-MIN-SIGNAL
